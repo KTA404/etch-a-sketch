@@ -1,0 +1,87 @@
+#board{
+    height: 700px;
+    width: 700px;
+    display: grid;
+    box-shadow: inset 0  -3em 3em black, 0 0 0 2px white, 0.3em 0.3em 1em black;
+}
+#flex-container{
+    height: inherit;
+    width: inherit;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(0.25turn, rgba,(96, 7,9, 252,0.082), white);
+}
+#board-hover{
+    cursor: pointer;
+}
+#content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 300px;
+    min-height: 300px;
+    width: inherit;
+    height: inherit;
+    max-width: 600px;
+    max-height: 600px;
+
+}
+#title{
+    display: flex;
+    align-items: center;
+}
+#buttons{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+button{
+    padding: 0.3em 1.2em;
+    margin: 0em 0.3em 0em 0.3em;
+    border-radius: 2em;
+    text-decoration: none;
+    font-weight: 600;
+    text-align: center;
+    transition: all 0.2s;
+}
+button:hover{
+    cursor: pointer;
+}
+#black{
+    background-color: black;
+    color: white;
+}
+#black:hover{
+    background-color: white;
+    color: black;
+}
+#gray{
+    background-color: rgb(126, 117, 117);
+    color: black;
+}
+#gray:hover{
+    background-color: gray;
+    color: white;
+}
+#random{
+    background: linear-gradient(0.25turn, pink, white, blue);
+}
+#random:hover{
+    background: linear-gradient(0.25turn, lime, wheat, yellow);
+}
+#eraser{
+    background-color: white;
+    color: black;
+}
+#eraser:hover{
+    background-color: white;
+    color: rgb(94, 92, 92);
+}
+#reset:hover{
+    color: darkgrey;
+}
+input{
+    width: 50px;
+}
+
+
